@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Systems I build: a Flutter POS app at the centre, connected to card terminals, thermal and network printers, Bluetooth scales, camera-based vision AI, and an offline-first sync layer to the cloud">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B14"/>
+      <stop offset="1" stop-color="#0B1324"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F2A4A"/>
+      <stop offset="1" stop-color="#0D2B2A"/>
+    </linearGradient>
+    <linearGradient id="coreStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2FA8F5"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2FA8F5" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#2FA8F5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#1B2A44"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="440" rx="18"/></clipPath>
+
+    <path id="p1" d="M340 92 C 450 92, 450 200, 512 206"/>
+    <path id="p2" d="M340 220 H 512"/>
+    <path id="p3" d="M340 348 C 450 348, 450 240, 512 234"/>
+    <path id="p4" d="M860 92 C 750 92, 750 200, 688 206"/>
+    <path id="p5" d="M860 220 H 688"/>
+    <path id="p6" d="M860 348 C 750 348, 750 240, 688 234"/>
+  </defs>
+  <style>
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Inter',Helvetica,Arial,sans-serif}
+    .mono{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace}
+    .wire{fill:none;stroke:#22406A;stroke-width:2;stroke-dasharray:6 6;animation:flow 1.2s linear infinite}
+    .wire.g{stroke:#1F5A4A}
+    @keyframes flow{to{stroke-dashoffset:-24}}
+    .breathe{transform-origin:600px 220px;animation:breathe 4s ease-in-out infinite}
+    @keyframes breathe{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.08);opacity:1}}
+    .node{opacity:0;animation:in .7s ease-out forwards}
+    .n1{animation-delay:.1s}.n2{animation-delay:.25s}.n3{animation-delay:.4s}.n4{animation-delay:.55s}.n5{animation-delay:.7s}.n6{animation-delay:.85s}
+    @keyframes in{from{opacity:0}to{opacity:1}}
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="440" fill="url(#bg)"/>
+    <rect width="1200" height="440" fill="url(#dots)"/>
+    <text x="40" y="40" class="mono" font-size="13" fill="#5B6B85">// what I build — where the app meets the physical world</text>
+
+    <!-- wires -->
+    <use href="#p1" class="wire"/>
+    <use href="#p2" class="wire"/>
+    <use href="#p3" class="wire"/>
+    <use href="#p4" class="wire g"/>
+    <use href="#p5" class="wire g"/>
+    <use href="#p6" class="wire g"/>
+
+    <!-- packets -->
+    <g fill="#9FD8FF">
+      <circle r="4"><animateMotion dur="2.6s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#p1"/></animateMotion></circle>
+      <circle r="4"><animateMotion dur="2.2s" repeatCount="indefinite" begin=".6s"><mpath href="#p2"/></animateMotion></circle>
+      <circle r="4"><animateMotion dur="2.6s" repeatCount="indefinite" begin="1.1s" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#p3"/></animateMotion></circle>
+    </g>
+    <g fill="#5EEAD4">
+      <circle r="4"><animateMotion dur="2.4s" repeatCount="indefinite" begin=".3s" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#p4"/></animateMotion></circle>
+      <circle r="4"><animateMotion dur="2.0s" repeatCount="indefinite"><mpath href="#p5"/></animateMotion></circle>
+      <circle r="4"><animateMotion dur="2.0s" repeatCount="indefinite" begin="1s" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#p5"/></animateMotion></circle>
+      <circle r="4"><animateMotion dur="2.6s" repeatCount="indefinite" begin=".9s"><mpath href="#p6"/></animateMotion></circle>
+    </g>
+
+    <!-- core -->
+    <circle class="breathe" cx="600" cy="220" r="150" fill="url(#glow)"/>
+    <rect x="512" y="150" width="176" height="140" rx="20" fill="url(#core)" stroke="url(#coreStroke)" stroke-width="2"/>
+    <g transform="translate(600 192)">
+      <path d="M-6 -16 L10 -16 L-8 2 L-16 -6 Z" fill="#54C5F8"/>
+      <path d="M-8 2 L10 2 L2 10 Z" fill="#54C5F8"/>
+      <path d="M2 10 L10 18 L-6 18 L-2 14 Z" fill="#01579B"/>
+    </g>
+    <text x="600" y="238" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#E6EDF7">Flutter POS</text>
+    <text x="600" y="260" text-anchor="middle" class="mono" font-size="11" fill="#8FA3BF">clean architecture</text>
+    <text x="600" y="276" text-anchor="middle" class="mono" font-size="11" fill="#8FA3BF">offline-first · tested</text>
+
+    <!-- left: hardware -->
+    <g class="node n1">
+      <rect x="60" y="58" width="280" height="68" rx="14" fill="#0F1B2E" stroke="#22406A"/>
+      <rect x="78" y="74" width="36" height="36" rx="9" fill="#12263F"/>
+      <rect x="86" y="82" width="20" height="14" rx="2" fill="none" stroke="#9FD8FF" stroke-width="2"/>
+      <path d="M86 87 H106" stroke="#9FD8FF" stroke-width="2"/>
+      <text x="128" y="88" class="sans" font-size="15" font-weight="700" fill="#E6EDF7">Card terminals</text>
+      <text x="128" y="108" class="mono" font-size="11" fill="#8FA3BF">payment SDKs · tap · chip</text>
+    </g>
+    <g class="node n2">
+      <rect x="60" y="186" width="280" height="68" rx="14" fill="#0F1B2E" stroke="#22406A"/>
+      <rect x="78" y="202" width="36" height="36" rx="9" fill="#12263F"/>
+      <rect x="86" y="214" width="20" height="12" rx="2" fill="none" stroke="#9FD8FF" stroke-width="2"/>
+      <path d="M90 214 V208 H102 V214 M90 226 V232 H102 V226" fill="none" stroke="#9FD8FF" stroke-width="2"/>
+      <text x="128" y="216" class="sans" font-size="15" font-weight="700" fill="#E6EDF7">Thermal &amp; network printers</text>
+      <text x="128" y="236" class="mono" font-size="11" fill="#8FA3BF">ESC/POS · receipts · tickets</text>
+    </g>
+    <g class="node n3">
+      <rect x="60" y="314" width="280" height="68" rx="14" fill="#0F1B2E" stroke="#22406A"/>
+      <rect x="78" y="330" width="36" height="36" rx="9" fill="#12263F"/>
+      <path d="M84 356 H108 M88 356 L92 342 H100 L104 356" fill="none" stroke="#9FD8FF" stroke-width="2"/>
+      <text x="128" y="344" class="sans" font-size="15" font-weight="700" fill="#E6EDF7">Bluetooth scales</text>
+      <text x="128" y="364" class="mono" font-size="11" fill="#8FA3BF">BLE · live weight · pricing</text>
+    </g>
+
+    <!-- right: intelligence & data -->
+    <g class="node n4">
+      <rect x="860" y="58" width="290" height="68" rx="14" fill="#0F1B2E" stroke="#1F5A4A"/>
+      <rect x="878" y="74" width="36" height="36" rx="9" fill="#0F2A26"/>
+      <circle cx="896" cy="92" r="8" fill="none" stroke="#5EEAD4" stroke-width="2"/>
+      <circle cx="896" cy="92" r="3" fill="#5EEAD4"/>
+      <text x="928" y="88" class="sans" font-size="15" font-weight="700" fill="#E6EDF7">Vision AI checkout</text>
+      <text x="928" y="108" class="mono" font-size="11" fill="#8FA3BF">detection · embeddings</text>
+    </g>
+    <g class="node n5">
+      <rect x="860" y="186" width="290" height="68" rx="14" fill="#0F1B2E" stroke="#1F5A4A"/>
+      <rect x="878" y="202" width="36" height="36" rx="9" fill="#0F2A26"/>
+      <path d="M886 226 a7 7 0 0 1 2 -13 a9 9 0 0 1 17 3 a6 6 0 0 1 -1 10 Z" fill="none" stroke="#5EEAD4" stroke-width="2"/>
+      <text x="928" y="216" class="sans" font-size="15" font-weight="700" fill="#E6EDF7">Offline sync</text>
+      <text x="928" y="236" class="mono" font-size="11" fill="#8FA3BF">local-first queue · conflicts</text>
+    </g>
+    <g class="node n6">
+      <rect x="860" y="314" width="290" height="68" rx="14" fill="#0F1B2E" stroke="#1F5A4A"/>
+      <rect x="878" y="330" width="36" height="36" rx="9" fill="#0F2A26"/>
+      <path d="M886 358 V348 M893 358 V340 M900 358 V344 M907 358 V336" stroke="#5EEAD4" stroke-width="3" stroke-linecap="round"/>
+      <text x="928" y="344" class="sans" font-size="15" font-weight="700" fill="#E6EDF7">Performance &amp; quality</text>
+      <text x="928" y="364" class="mono" font-size="11" fill="#8FA3BF">profiling · tests · CI</text>
+    </g>
+
+    <text x="600" y="414" text-anchor="middle" class="mono" font-size="12" fill="#5B6B85">hardware ⇄ software ⇄ AI</text>
+    <rect x="0.5" y="0.5" width="1199" height="439" rx="18" fill="none" stroke="#1E3354"/>
+  </g>
+</svg>

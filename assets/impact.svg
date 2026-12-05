@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-label="7+ years engineering; 15,000+ transactions per game day; 10+ freelance projects across 4 countries with 100% Job Success; 4 engineers mentored">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F1B2E"/>
+      <stop offset="1" stop-color="#0A1322"/>
+    </linearGradient>
+    <linearGradient id="num" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9FD8FF"/>
+      <stop offset="1" stop-color="#5EEAD4"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2FA8F5"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Inter',Helvetica,Arial,sans-serif}
+    .mono{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace}
+    .c{opacity:0;animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
+    .c2{animation-delay:.25s}.c3{animation-delay:.5s}.c4{animation-delay:.75s}
+    @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+    .fill{transform-box:fill-box;transform-origin:left center;transform:scaleX(0);animation:fill 1.6s cubic-bezier(.2,.7,.2,1) forwards}
+    .f2{animation-delay:.35s}.f3{animation-delay:.6s}.f4{animation-delay:.85s}
+    @keyframes fill{to{transform:scaleX(1)}}
+  </style>
+
+  <g class="c c1">
+    <rect x="2" y="2" width="282" height="172" rx="16" fill="url(#card)" stroke="#1E3354"/>
+    <text x="28" y="44" class="mono" font-size="12" fill="#5B6B85" letter-spacing="1.5">EXPERIENCE</text>
+    <text x="26" y="104" class="sans" font-size="52" font-weight="800" fill="url(#num)">7+</text>
+    <text x="28" y="136" class="sans" font-size="15" fill="#C9D6E8">years building software</text>
+    <rect x="28" y="152" width="230" height="4" rx="2" fill="#16243A"/>
+    <rect class="fill" x="28" y="152" width="230" height="4" rx="2" fill="url(#bar)"/>
+  </g>
+
+  <g class="c c2">
+    <rect x="306" y="2" width="282" height="172" rx="16" fill="url(#card)" stroke="#1E3354"/>
+    <text x="332" y="44" class="mono" font-size="12" fill="#5B6B85" letter-spacing="1.5">STADIUM POS</text>
+    <text x="330" y="104" class="sans" font-size="52" font-weight="800" fill="url(#num)">15K+</text>
+    <text x="332" y="136" class="sans" font-size="15" fill="#C9D6E8">transactions per game day</text>
+    <rect x="332" y="152" width="230" height="4" rx="2" fill="#16243A"/>
+    <rect class="fill f2" x="332" y="152" width="230" height="4" rx="2" fill="url(#bar)"/>
+  </g>
+
+  <g class="c c3">
+    <rect x="610" y="2" width="282" height="172" rx="16" fill="url(#card)" stroke="#1E3354"/>
+    <text x="636" y="44" class="mono" font-size="12" fill="#5B6B85" letter-spacing="1.5">FREELANCE</text>
+    <text x="634" y="104" class="sans" font-size="52" font-weight="800" fill="url(#num)">100%</text>
+    <text x="636" y="136" class="sans" font-size="15" fill="#C9D6E8">JSS · 10+ projects · 4 countries</text>
+    <rect x="636" y="152" width="230" height="4" rx="2" fill="#16243A"/>
+    <rect class="fill f3" x="636" y="152" width="230" height="4" rx="2" fill="url(#bar)"/>
+  </g>
+
+  <g class="c c4">
+    <rect x="914" y="2" width="282" height="172" rx="16" fill="url(#card)" stroke="#1E3354"/>
+    <text x="940" y="44" class="mono" font-size="12" fill="#5B6B85" letter-spacing="1.5">LEADERSHIP</text>
+    <text x="938" y="104" class="sans" font-size="52" font-weight="800" fill="url(#num)">4</text>
+    <text x="940" y="136" class="sans" font-size="15" fill="#C9D6E8">engineers mentored · tech lead</text>
+    <rect x="940" y="152" width="230" height="4" rx="2" fill="#16243A"/>
+    <rect class="fill f4" x="940" y="152" width="230" height="4" rx="2" fill="url(#bar)"/>
+  </g>
+</svg>

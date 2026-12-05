@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Journey: 2016 CSE at Dhaka City College; 2020 Upwork freelancer; 2021 Brain Station 23, technical lead; 2024 Flutter Meetup speaker; 2025 Senior Software Engineer at CHEQ; 2026 Flutter Guild speaker">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B14"/>
+      <stop offset="1" stop-color="#0B1324"/>
+    </linearGradient>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="80" y1="0" x2="1120" y2="0">
+      <stop offset="0" stop-color="#2FA8F5"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="340" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Inter',Helvetica,Arial,sans-serif}
+    .mono{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace}
+    .draw{stroke-dasharray:1040;stroke-dashoffset:1040;animation:draw 3.6s cubic-bezier(.4,0,.2,1) forwards}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    .m{opacity:0;animation:pop .6s ease-out forwards}
+    .m1{animation-delay:.2s}.m2{animation-delay:.85s}.m3{animation-delay:1.5s}.m4{animation-delay:2.15s}.m5{animation-delay:2.8s}.m6{animation-delay:3.45s}
+    @keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    .now{animation:ring 2s ease-out infinite;animation-delay:3.8s;opacity:0}
+    @keyframes ring{0%{opacity:.9;r:9}100%{opacity:0;r:26}}
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <text x="40" y="40" class="mono" font-size="13" fill="#5B6B85">$ git log --oneline --reverse career</text>
+
+    <line x1="80" y1="170" x2="1120" y2="170" stroke="#16243A" stroke-width="4" stroke-linecap="round"/>
+    <line class="draw" x1="80" y1="170" x2="1120" y2="170" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- 1 -->
+    <g class="m m1">
+      <circle cx="100" cy="170" r="9" fill="#0B1324" stroke="#2FA8F5" stroke-width="3"/>
+      <text x="100" y="124" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#9FD8FF">2016</text>
+      <text x="100" y="212" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#E6EDF7">Computer Science</text>
+      <text x="100" y="232" text-anchor="middle" class="mono" font-size="11" fill="#8FA3BF">Dhaka City College</text>
+      <text x="100" y="250" text-anchor="middle" class="mono" font-size="11" fill="#8FA3BF">C/C++ · algorithms</text>
+    </g>
+    <!-- 2 -->
+    <g class="m m2">
+      <circle cx="300" cy="170" r="9" fill="#0B1324" stroke="#2FA8F5" stroke-width="3"/>
+      <text x="300" y="124" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#9FD8FF">2020</text>
+      <text x="300" y="212" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#E6EDF7">Freelancer, Upwork</text>
+      <text x="300" y="232" text-anchor="middle" class="mono" font-size="11" fill="#8FA3BF">10+ apps · 4 countries</text>
+      <text x="300" y="250" text-anchor="middle" class="mono" font-size="11" fill="#8FA3BF">100% Job Success</text>
+    </g>
+    <!-- 3 -->
+    <g class="m m3">
+      <circle cx="500" cy="170" r="9" fill="#0B1324" stroke="#3BBCE0" stroke-width="3"/>
+      <text x="500" y="124" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#9FD8FF">2021</text>
+      <text x="500" y="212" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#E6EDF7">Brain Station 23</text>
+      <text x="500" y="232" text-anchor="middle" class="mono" font-size="11" fill="#8FA3BF">tech lead · Ride A Like</text>
+      <text x="500" y="250" text-anchor="middle" class="mono" font-size="11" fill="#8FA3BF">mentored 4 engineers</text>
+    </g>
+    <!-- 4 -->
+    <g class="m m4">
+      <circle cx="700" cy="170" r="9" fill="#0B1324" stroke="#3BC8C6" stroke-width="3"/>
+      <text x="700" y="124" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#9FD8FF">2024</text>
+      <text x="700" y="212" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#E6EDF7">Speaker</text>
+      <text x="700" y="232" text-anchor="middle" class="mono" font-size="11" fill="#8FA3BF">Flutter Meetup</text>
+      <text x="700" y="250" text-anchor="middle" class="mono" font-size="11" fill="#8FA3BF">app optimization</text>
+    </g>
+    <!-- 5 -->
+    <g class="m m5">
+      <circle cx="900" cy="170" r="9" fill="#0B1324" stroke="#38D0AA" stroke-width="3"/>
+      <text x="900" y="124" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#9FD8FF">2025</text>
+      <text x="900" y="212" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#E6EDF7">Senior SWE, CHEQ</text>
+      <text x="900" y="232" text-anchor="middle" class="mono" font-size="11" fill="#8FA3BF">stadium POS · US venues</text>
+      <text x="900" y="250" text-anchor="middle" class="mono" font-size="11" fill="#8FA3BF">payments · hardware · AI</text>
+    </g>
+    <!-- 6 -->
+    <g class="m m6">
+      <circle class="now" cx="1100" cy="170" r="9" fill="none" stroke="#5EEAD4" stroke-width="2"/>
+      <circle cx="1100" cy="170" r="9" fill="#34D399"/>
+      <text x="1100" y="124" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#5EEAD4">2026 · now</text>
+      <text x="1100" y="212" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#E6EDF7">Flutter Guild</text>
+      <text x="1100" y="232" text-anchor="middle" class="mono" font-size="11" fill="#8FA3BF">“Offline Sync That</text>
+      <text x="1100" y="250" text-anchor="middle" class="mono" font-size="11" fill="#8FA3BF">Survives the Rush”</text>
+    </g>
+
+    <text x="40" y="306" class="mono" font-size="12" fill="#5B6B85">HEAD → main  ·  still learning: embedded systems, on-device ML</text>
+    <rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="none" stroke="#1E3354"/>
+  </g>
+</svg>
