@@ -18,13 +18,15 @@
 
 I'm **Hasibul**, a senior software engineer who builds mobile software that has to work in the real world: on a counter, next to a card reader, a receipt printer and a line of hungry fans.
 
-By day I'm at **CHEQ**, working on the Flutter point-of-sale app that runs food and beverage ordering in **US stadiums**. On a game day it handles **15,000+ transactions**, and it has to keep going when the network doesn't.
+By day I'm at **CHEQ**, working on the Flutter point-of-sale app that runs food and beverage ordering in **US stadiums**. On a game day it handles **15,000+ transactions**, and it has to keep going when the network doesn't. We ship it using **AI-DLC**, the AI-driven development lifecycle: AI agents draft the plans, stories, code and tests, and engineers make the decisions.
 
 ```dart
 final hasibul = Engineer(
   role:      'Senior Software Engineer @ CHEQ',
   craft:     ['Flutter', 'Dart', 'Kotlin', 'Clean Architecture'],
   domain:    ['POS', 'Payments', 'Hardware integration', 'Computer vision'],
+  process:   ['SDLC', 'AI-DLC', 'Agentic development', 'Scrum (CSPO)'],
+  copilots:  ['Claude', 'Codex', 'Cursor', 'Gemini'],
   believes:  'Good software is invisible. Especially at the checkout.',
   basedIn:   'Dhaka, Bangladesh 🇧🇩',
 );
@@ -44,7 +46,7 @@ final hasibul = Engineer(
 
 **Then came people.** At **Brain Station 23** (2021–2025) I grew from writing features to shaping systems. I architected mobile apps, set code standards, reviewed code, **mentored four developers**, and led the *Ride A Like* team as its technical lead. I learned that the best architecture is the one the whole team can understand.
 
-**Now, the physical world.** At **CHEQ** (since 2025) my code talks to hardware. I integrated thermal and network printers and Bluetooth weighing scales, maintain the card-terminal payment integration, and worked on **Visual Cart Checkout**, a camera-based AI checkout that recognises products with no barcode scanning at all.
+**Now, the physical world.** At **CHEQ** (since 2025) my code talks to hardware. I integrated thermal and network printers and Bluetooth weighing scales, maintain the card-terminal payment integration, and worked on **Visual Cart Checkout**, a camera-based AI checkout that recognises products with no barcode scanning at all. The team works in an **AI-DLC** model, and I use AI agents in every stage, from turning intent into specs to building, testing and reviewing.
 
 Along the way I've spoken about what I've learned: app optimization at **Flutter Meetup 2024**, and *"Offline Sync That Survives the Rush"* at **Flutter Guild 2026**.
 
@@ -94,8 +96,19 @@ Along the way I've spoken about what I've learned: app optimization at **Flutter
 ### 🤝 Leadership
 - Technical lead and system design
 - Mentoring and code review culture
-- Certified Scrum Product Owner (CSPO)
+- Certified Scrum Product Owner (CSPO): turning business intent into a clear backlog and specs, for people and agents alike
 - Speaking and sharing with the Flutter community
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🤖 AI-native delivery
+- **Full SDLC ownership**: requirements, architecture, build, test, release and operations
+- **AI-DLC at CHEQ**: AI drafts plans, stories, designs and tests; the team validates and decides in short, focused cycles (*bolts*)
+- **Agentic development**: coding agents with clear context, guardrails and human review, never unattended merges
+- **Spec-first work** so that agent output stays testable, reviewable and maintainable
 
 </td>
 </tr>
@@ -109,6 +122,14 @@ Along the way I've spoken about what I've learned: app optimization at **Flutter
   <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,androidstudio,firebase,sqlite,mysql&theme=dark" alt="Mobile and data stack"/>
   <br/>
   <img src="https://skillicons.dev/icons?i=python,opencv,cpp,c,git,github,githubactions,figma&theme=dark" alt="AI, systems and tooling stack"/>
+  <br/><br/>
+  <b>AI engineering toolkit</b>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Claude-0B1324?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude"/>
+  <img src="https://img.shields.io/badge/Codex-0B1324?style=for-the-badge&logo=gnometerminal&logoColor=E6EDF7" alt="OpenAI Codex"/>
+  <img src="https://img.shields.io/badge/Cursor-0B1324?style=for-the-badge&logo=cursor&logoColor=E6EDF7" alt="Cursor"/>
+  <img src="https://img.shields.io/badge/Gemini-0B1324?style=for-the-badge&logo=googlegemini&logoColor=8E75FF" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/AI--DLC-0B1324?style=for-the-badge&logo=githubactions&logoColor=5EEAD4" alt="AI-DLC"/>
 </p>
 
 <br/>
@@ -125,10 +146,11 @@ Along the way I've spoken about what I've learned: app optimization at **Flutter
 
 ## 🔭 Right now
 
-- ⚙️ Building stadium-scale POS software at **CHEQ**
+- ⚙️ Building stadium-scale POS software at **CHEQ**, delivered with AI-DLC
+- 🤖 Refining agentic workflows with Claude, Codex, Cursor and Gemini
 - 🧠 Going deeper on on-device ML for visual checkout
 - 🔩 Learning embedded systems: microcontrollers, protocols, secure boot
-- 💬 Happy to talk about **Flutter architecture, offline-first design, POS hardware or payments**
+- 💬 Happy to talk about **Flutter architecture, offline-first design, AI-native delivery, POS hardware or payments**
 
 <br/>
 

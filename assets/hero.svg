@@ -36,9 +36,9 @@
     @keyframes drift2{from{transform:translate(0,0)}to{transform:translate(-70px,-20px)}}
     .cursor{animation:blink 1s steps(1) infinite}
     @keyframes blink{50%{opacity:0}}
-    .rot{opacity:0;animation:rot 12s infinite}
-    .r2{animation-delay:3s}.r3{animation-delay:6s}.r4{animation-delay:9s}
-    @keyframes rot{0%{opacity:0;transform:translateY(8px)}4%{opacity:1;transform:translateY(0)}22%{opacity:1;transform:translateY(0)}26%{opacity:0;transform:translateY(-8px)}100%{opacity:0}}
+    .rot{opacity:0;animation:rot 15s infinite}
+    .r2{animation-delay:3s}.r3{animation-delay:6s}.r4{animation-delay:9s}.r5{animation-delay:12s}
+    @keyframes rot{0%{opacity:0;transform:translateY(8px)}3%{opacity:1;transform:translateY(0)}18%{opacity:1;transform:translateY(0)}21%{opacity:0;transform:translateY(-8px)}100%{opacity:0}}
     .fade{opacity:0;animation:fade .9s ease-out forwards}
     .d1{animation-delay:.2s}.d2{animation-delay:.6s}.d3{animation-delay:1s}.d4{animation-delay:1.4s}
     @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
@@ -83,6 +83,7 @@
       <g class="rot r2"><text x="88" y="262" fill="#9FD8FF">wiring Flutter to terminals, printers &amp; scales</text></g>
       <g class="rot r3"><text x="88" y="262" fill="#9FD8FF">teaching cameras to recognise products</text></g>
       <g class="rot r4"><text x="88" y="262" fill="#9FD8FF">designing offline-first apps that survive the rush</text></g>
+      <g class="rot r5"><text x="88" y="262" fill="#9FD8FF">running AI-DLC: agents build, humans decide</text></g>
     </g>
 
     <g class="fade d4">
@@ -96,7 +97,7 @@
         <rect x="506" y="300" width="108" height="30" rx="15" fill="#0F1B2E" stroke="#1F5A4A"/>
         <text x="560" y="320" text-anchor="middle" fill="#5EEAD4">CSPO®</text>
       </g>
-      <text x="64" y="364" class="mono" font-size="14" fill="#5B6B85">hardware ⇄ software ⇄ AI<tspan class="cursor" fill="#5EEAD4"> ▍</tspan></text>
+      <text x="64" y="364" class="mono" font-size="14" fill="#5B6B85">hardware ⇄ software ⇄ AI agents<tspan class="cursor" fill="#5EEAD4"> ▍</tspan></text>
     </g>
 
     <!-- right: POS terminal illustration -->
