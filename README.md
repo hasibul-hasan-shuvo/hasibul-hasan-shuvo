@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://hasibul-hasan-shuvo.github.io"><img src="https://img.shields.io/badge/Portfolio-0B1324?style=for-the-badge&logo=googlechrome&logoColor=5EEAD4" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/iamhasibulhasan/"><img src="https://img.shields.io/badge/LinkedIn-0B1324?style=for-the-badge&logo=linkedin&logoColor=2FA8F5" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/hasibul-hasan-shuvo/"><img src="https://img.shields.io/badge/LinkedIn-0B1324?style=for-the-badge&logo=linkedin&logoColor=2FA8F5" alt="LinkedIn"/></a>
 <a href="https://www.upwork.com/freelancers/~011fc430e5dd1a8584"><img src="https://img.shields.io/badge/Upwork-0B1324?style=for-the-badge&logo=upwork&logoColor=34D399" alt="Upwork"/></a>
 <img src="https://img.shields.io/badge/CSPO-Certified-0B1324?style=for-the-badge&labelColor=0B1324&color=1F5A4A" alt="Certified Scrum Product Owner"/>
 <img src="https://komarev.com/ghpvc/?username=hasibul-hasan-shuvo&style=for-the-badge&color=1E3354&label=PROFILE+VIEWS" alt="Profile views"/>
@@ -170,7 +170,7 @@ Along the way I've spoken about what I've learned: app optimization at **Flutter
 ### Let's build something that works when it matters.
 
 <a href="https://hasibul-hasan-shuvo.github.io"><b>Portfolio</b></a> ·
-<a href="https://www.linkedin.com/in/iamhasibulhasan/"><b>LinkedIn</b></a> ·
+<a href="https://www.linkedin.com/in/hasibul-hasan-shuvo/"><b>LinkedIn</b></a> ·
 <a href="https://www.upwork.com/freelancers/~011fc430e5dd1a8584"><b>Upwork</b></a>
 
 <sub><code>hardware ⇄ software ⇄ AI</code></sub>
